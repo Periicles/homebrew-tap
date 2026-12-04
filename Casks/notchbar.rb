@@ -1,6 +1,6 @@
 cask "notchbar" do
-  version "0.4.1"
-  sha256 "04b635d7b3f617cfe3cb324f0405bdeff46640ab799e7101e52b2c6cdb60edbb"
+  version "0.5.0"
+  sha256 "12f21f5f94d10ad9b1b6b0db7ffc81082e6373e6f4f618e481a077d91c737570"
 
   url "https://github.com/Periicles/Notchapp/releases/download/v#{version}/NotchBar.dmg"
   name "NotchBar"
